@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Ridge — focus app for Android</title>
+<meta name="description" content="Ridge quietly pauses the apps that pull your focus, and rests them at night. Free. No account. Nothing leaves your phone.">
+<style>
+  :root {
+    --paper:#F5F2ED; --card:#FFFFFF; --vermillion:#D94030; --verm-light:#F5DDD9;
+    --ink:#2A2A2A; --dim:#6E6E6E; --mid:#888880; --outline:#CCC8C3;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html { scroll-behavior:smooth; }
+  body {
+    background:var(--paper); color:var(--ink);
+    font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.5; overflow-x:hidden;
+  }
+  .wrap { max-width:520px; margin:0 auto; padding:0 22px 60px; }
+
+  /* header */
+  header { display:flex; align-items:center; gap:11px; padding:26px 0 8px; }
+  .dot { width:20px; height:20px; border-radius:50%; background:var(--vermillion); }
+  .name { font-size:22px; font-weight:800; letter-spacing:0.16em; }
+
+  /* hero */
+  .hero { padding:30px 0 8px; }
+  .h-kick { font-size:13px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:var(--vermillion); }
+  .h-title { font-size:52px; font-weight:900; letter-spacing:-0.03em; line-height:0.95; margin-top:10px; }
+  .h-title .d { color:var(--vermillion); }
+  .h-sub { font-size:19px; font-weight:600; margin-top:16px; color:var(--ink); }
+  .h-body { font-size:15px; color:var(--dim); margin-top:12px; font-weight:500; }
+
+  /* download */
+  .dl { margin:26px 0 8px; }
+  .btn {
+    display:flex; align-items:center; justify-content:center; gap:12px;
+    width:100%; background:var(--vermillion); color:#fff;
+    font-size:21px; font-weight:800; letter-spacing:0.01em;
+    padding:20px; border-radius:14px; text-decoration:none;
+    box-shadow:0 6px 20px rgba(217,64,48,0.32);
+  }
+  .btn:active { transform:translateY(1px); }
+  .btn .ico { font-size:24px; }
+  .dl-meta { text-align:center; font-size:13px; color:var(--mid); margin-top:12px; font-weight:600; }
+  .dl-meta .pill { display:inline-block; background:var(--verm-light); color:var(--vermillion); padding:2px 9px; border-radius:20px; font-weight:800; margin:0 3px; }
+
+  /* trust strip */
+  .trust { display:flex; gap:10px; margin:22px 0 6px; }
+  .trust div {
+    flex:1; background:var(--card); border:1px solid var(--outline); border-radius:11px;
+    padding:13px 10px; text-align:center; font-size:12px; font-weight:700; color:var(--ink);
+  }
+  .trust div span { display:block; font-size:19px; margin-bottom:5px; }
+
+  /* steps */
+  .steps { margin-top:34px; }
+  .steps h2 { font-size:24px; font-weight:900; letter-spacing:-0.01em; }
+  .steps .lead { font-size:14px; color:var(--dim); margin-top:6px; font-weight:500; }
+  .step {
+    display:flex; gap:15px; margin-top:18px; background:var(--card);
+    border:1px solid var(--outline); border-radius:14px; padding:16px;
+  }
+  .step .num {
+    flex:0 0 34px; height:34px; border-radius:50%;
+    background:var(--ink); color:#fff; font-weight:800; font-size:16px;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .step .txt { font-size:15px; }
+  .step .txt b { font-weight:800; }
+  .step .quote {
+    display:block; margin-top:7px; padding:9px 12px;
+    background:var(--paper); border-left:3px solid var(--vermillion); border-radius:0 8px 8px 0;
+    font-size:13.5px; color:var(--dim); font-style:italic;
+  }
+  .step .tap { color:var(--vermillion); font-weight:800; font-style:normal; }
+
+  /* why box */
+  .why { margin-top:30px; background:var(--verm-light); border-radius:14px; padding:20px; }
+  .why h3 { font-size:16px; font-weight:800; color:var(--vermillion); }
+  .why p { font-size:14px; color:#7a3a32; margin-top:8px; font-weight:500; }
+
+  /* footer */
+  footer { margin-top:36px; text-align:center; font-size:12px; color:var(--mid); font-weight:600; }
+  .mtn { width:100%; height:120px; margin-top:24px; opacity:0.9; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="dot"></div>
+    <div class="name">RIDGE</div>
+  </header>
+
+  <section class="hero">
+    <div class="h-kick">Time for the things that matter</div>
+    <h1 class="h-title">Lock in<span class="d">.</span></h1>
+    <p class="h-sub">Set the distractions aside and make space for sleep, school, and the people in front of you.</p>
+    <p class="h-body">Ridge quietly pauses the apps that pull your focus, then rests them at night so you can wind down. You pick what to mute and when.</p>
+  </section>
+
+  <section class="dl">
+    <a class="btn" href="https://github.com/Ferelse/ridge/releases/latest/download/ridge.apk">
+      <span class="ico">⬇</span> Download Ridge
+    </a>
+    <div class="dl-meta">
+      <span class="pill">Android</span> · version 1.0.0 · 3.7 MB · free
+    </div>
+  </section>
+
+  <section class="trust">
+    <div><span>🔒</span>No account</div>
+    <div><span>🚫</span>No tracking</div>
+    <div><span>📵</span>Stays on your phone</div>
+  </section>
+
+  <section class="steps">
+    <h2>How to install</h2>
+    <p class="lead">About 30 seconds. Because Ridge isn't on the Play Store yet, your phone will double-check with you a couple of times. That's normal, and here's exactly what to tap.</p>
+
+    <div class="step">
+      <div class="num">1</div>
+      <div class="txt"><b>Tap “Download Ridge” above.</b> Your phone saves the file. When it finishes, tap <b>Open</b> (or find <b>ridge.apk</b> in your notifications / Downloads).</div>
+    </div>
+
+    <div class="step">
+      <div class="num">2</div>
+      <div class="txt"><b>If your phone says it can't install:</b>
+        <span class="quote">“For your security, your phone isn't allowed to install unknown apps from this source.”</span>
+        Tap <span class="tap">Settings</span>, turn on <b>“Allow from this source,”</b> then tap back. You only do this once.</div>
+    </div>
+
+    <div class="step">
+      <div class="num">3</div>
+      <div class="txt"><b>If you see a Play Protect warning:</b>
+        <span class="quote">“Unsafe app blocked” / “app from an unknown developer.”</span>
+        Tap <span class="tap">More details</span>, then <span class="tap">Install anyway</span>. This shows for any app outside the Play Store, and it doesn't mean anything's wrong.</div>
+    </div>
+
+    <div class="step">
+      <div class="num">4</div>
+      <div class="txt"><b>Tap Install, then Open.</b> Ridge will walk you through granting the permissions it needs to block apps. That's it. You're in.</div>
+    </div>
+  </section>
+
+  <section class="why">
+    <h3>Why the warnings?</h3>
+    <p>Ridge is shared directly, not through the Play Store, so Android asks you to confirm. Nothing about Ridge is sent anywhere — no sign-up, no account, no analytics. Everything stays on your device.</p>
+  </section>
+
+  <svg class="mtn" viewBox="0 120 400 360" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
+    <path fill="#F3D9D3" d="M180,130 a80,80 0 1,0 160,0 a80,80 0 1,0 -160,0" />
+    <path fill="#FFFFFF" stroke="#EAE5DF" stroke-width="0.8" d="M0,295 L20,285 L50,288 L80,278 L110,282 L140,272 L170,278 L200,268 L230,275 L260,265 L290,272 L320,262 L350,270 L380,260 L400,268 L400,480 L0,480 Z" />
+    <path fill="#FFFFFF" stroke="#E2DDD6" stroke-width="1.2" d="M0,330 L25,312 L50,318 L80,302 L105,310 L130,295 L160,305 L185,290 L210,298 L240,282 L270,292 L295,280 L325,290 L355,278 L385,288 L400,282 L400,480 L0,480 Z" />
+    <path fill="#FBFAF8" stroke="#DAD5CE" stroke-width="1.8" d="M0,380 L25,362 L50,350 L75,335 L100,315 L120,290 L138,265 L155,245 L172,235 L190,240 L210,252 L230,242 L248,230 L265,240 L285,258 L310,278 L335,298 L360,315 L385,332 L400,345 L400,480 L0,480 Z" />
+    <path fill="#FFFFFF" stroke="#DDD8D1" stroke-width="2.0" d="M0,420 L20,408 L45,400 L70,405 L95,392 L120,398 L148,388 L175,392 L200,382 L228,388 L255,378 L280,385 L308,375 L335,382 L360,390 L385,382 L400,392 L400,480 L0,480 Z" />
+    <path fill="#ECE7E1" stroke="#D2CDC6" stroke-width="1.0" d="M40,405 L48,378 L56,405 Z M145,392 L153,365 L161,392 Z M265,382 L272,358 L279,382 Z M350,388 L356,365 L362,388 Z" />
+  </svg>
+
+  <footer>
+    Ridge · a focus app for Android · made to help you climb.
+  </footer>
+
+</div>
+</body>
+</html>
